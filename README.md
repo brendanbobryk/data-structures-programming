@@ -24,6 +24,6 @@ The unlabeled Week 3 input lab is grouped here based on its week title and share
 
 ## Run a project
 
-Enter the folder with that exercise’s `pom.xml` before building or running it. Each Maven project is independent and retains its original compiler settings. Use a JDK that supports those settings, then run `mvn test`. Run exercises that read local JSON from the same project folder.
+Enter the folder with that exercise’s `pom.xml` before building or running it. Each Maven project is independent and retains its original compiler settings. Use **JDK 17** with Maven, then run `mvn test`. The original projects target Java 7; JDK 20 and newer no longer support that compiler target. If you have multiple JDKs installed, use `mvn -v` to confirm Maven is using JDK 17. Run exercises that read local JSON from the same project folder.
 
 Generated build output and machine-specific editor settings were left in the originals rather than imported.
